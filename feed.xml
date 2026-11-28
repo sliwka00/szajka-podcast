@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Szajka z Jedłownika</title>
+<link>https://sliwka00.github.io/szajka-podcast/</link>
+<language>pl</language>
+<atom:link href="https://sliwka00.github.io/szajka-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Bajki na dobranoc dla dzieci 6–9 lat. Zosia, Staś, Ada, Franek i Hania przez czkawkę smoka Gapcia lądują na Śląsku w roku 1947. Czyta tata.</description>
+<itunes:summary>Bajki na dobranoc dla dzieci 6–9 lat. Zosia, Staś, Ada, Franek i Hania przez czkawkę smoka Gapcia lądują na Śląsku w roku 1947. Czyta tata.</itunes:summary>
+<itunes:author>Paweł</itunes:author>
+<itunes:type>serial</itunes:type>
+<itunes:explicit>false</itunes:explicit>
+<itunes:block>Yes</itunes:block>
+<itunes:image href="https://sliwka00.github.io/szajka-podcast/okladka.jpg"/>
+<itunes:category text="Kids &amp; Family"/>
+<image><url>https://sliwka00.github.io/szajka-podcast/okladka.jpg</url><title>Szajka z Jedłownika</title><link>https://sliwka00.github.io/szajka-podcast/</link></image>
+<lastBuildDate>Fri, 04 Dec 2026 17:20:17 +0000</lastBuildDate>
+<item>
+<title>R1. Czkawka Gapcia</title>
+<description>Rozdział 1. Czkawka Gapcia, czyli jak wylądowaliśmy w gnoju i w roku 1947.</description>
+<enclosure url="https://sliwka00.github.io/szajka-podcast/odcinki/S1R01-638a8c4b.mp3" length="34634172" type="audio/mpeg"/>
+<guid isPermaLink="false">R01-638a8c4b-p</guid>
+<pubDate>Mon, 02 Nov 2026 19:00:00 +0000</pubDate>
+<itunes:duration>1443</itunes:duration>
+<itunes:season>1</itunes:season>
+<itunes:episode>1</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>R2. Żelazny smok</title>
+<description>Rozdział 2. Żelazny smok, czyli burza, wóz w potoku i traktor, który zapalił do tyłu.</description>
+<enclosure url="https://sliwka00.github.io/szajka-podcast/odcinki/S1R02-7c69d9e2.mp3" length="35059881" type="audio/mpeg"/>
+<guid isPermaLink="false">R02-7c69d9e2-p</guid>
+<pubDate>Tue, 03 Nov 2026 19:00:00 +0000</pubDate>
+<itunes:duration>1460</itunes:duration>
+<itunes:season>1</itunes:season>
+<itunes:episode>2</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>R3. Mecz o furę kartofli</title>
+<description>Rozdział 3. Mecz o furę kartofli, czyli świński pęcherz, fanga w nos i najważniejsze podanie świata.</description>
+<enclosure url="https://sliwka00.github.io/szajka-podcast/odcinki/S1R03-92fb92a9.mp3" length="40471632" type="audio/mpeg"/>
+<guid isPermaLink="false">R03-92fb92a9-p</guid>
+<pubDate>Wed, 04 Nov 2026 19:00:00 +0000</pubDate>
+<itunes:duration>1686</itunes:duration>
+<itunes:season>1</itunes:season>
+<itunes:episode>3</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>R4. Noc koniokradów</title>
+<description>Rozdział 4. Noc koniokradów, czyli Zosia, Baśka i najgłośniejszy budzik świata.</description>
+<enclosure url="https://sliwka00.github.io/szajka-podcast/odcinki/S1R04-429ac94c.mp3" length="34321353" type="audio/mpeg"/>
+<guid isPermaLink="false">R04-429ac94c-p</guid>
+<pubDate>Thu, 05 Nov 2026 19:00:00 +0000</pubDate>
+<itunes:duration>1429</itunes:duration>
+<itunes:season>1</itunes:season>
+<itunes:episode>4</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>R5. Waga, która kłamała</title>
+<description>Rozdział 5. Waga, która kłamała, czyli odpust, kamyk pod miską i skok przez strumień.</description>
+<enclosure url="https://sliwka00.github.io/szajka-podcast/odcinki/S1R05-38d5f1c5.mp3" length="31580385" type="audio/mpeg"/>
+<guid isPermaLink="false">R05-38d5f1c5-p</guid>
+<pubDate>Fri, 06 Nov 2026 19:00:00 +0000</pubDate>
+<itunes:duration>1315</itunes:duration>
+<itunes:season>1</itunes:season>
+<itunes:episode>5</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>Sezon 2, R1. Czkawka do góry nogami</title>
+<description>Sezon 2. Rozdział 1. Czkawka do góry nogami, czyli hałda, gołębie i dziewczyna, która niczego nie zakazywała.</description>
+<enclosure url="https://sliwka00.github.io/szajka-podcast/odcinki/S2R01-7bec0c70.mp3" length="34544575" type="audio/mpeg"/>
+<guid isPermaLink="false">S2R01-7bec0c70-p</guid>
+<pubDate>Sat, 07 Nov 2026 19:00:00 +0000</pubDate>
+<itunes:duration>1439</itunes:duration>
+<itunes:season>2</itunes:season>
+<itunes:episode>1</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>R6. Pułapka pod spichlerzem</title>
+<description>Rozdział 6. Pułapka pod spichlerzem, czyli komendant, zasuwa i odsiecz z Turzy.</description>
+<enclosure url="https://sliwka00.github.io/szajka-podcast/odcinki/S1R06-3a126da1.mp3" length="30970381" type="audio/mpeg"/>
+<guid isPermaLink="false">R06-3a126da1-p</guid>
+<pubDate>Sat, 07 Nov 2026 19:00:00 +0000</pubDate>
+<itunes:duration>1290</itunes:duration>
+<itunes:season>1</itunes:season>
+<itunes:episode>6</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>R7. Gwizdki</title>
+<description>Rozdział 7. Gwizdki, czyli studnia, sroka na topoli i smoki w lesie.</description>
+<enclosure url="https://sliwka00.github.io/szajka-podcast/odcinki/S1R07-16e90d66.mp3" length="28139080" type="audio/mpeg"/>
+<guid isPermaLink="false">R07-16e90d66-p</guid>
+<pubDate>Sun, 08 Nov 2026 19:00:00 +0000</pubDate>
+<itunes:duration>1172</itunes:duration>
+<itunes:season>1</itunes:season>
+<itunes:episode>7</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+</channel>
+</rss>
